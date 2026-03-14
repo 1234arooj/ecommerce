@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack E-commerce website with MERN stack",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "server-install": "cd backend && npm install",
+    "client-install": "cd frontend && npm install",
+    "install-all": "npm run server-install && npm run client-install",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["ecommerce", "mern", "react", "node", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
